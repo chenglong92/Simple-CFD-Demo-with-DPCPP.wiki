@@ -30,6 +30,7 @@ int main()
 ```
 
 ## **3. Explicit Instantiation**
+**[Definition]: ** directly tell the compiler to create specific instantiation of the function.  
 [Explicit Instantiation](https://blog.csdn.net/Jxianxu/article/details/124359007)  
 ```CPP
 // template.hpp  
