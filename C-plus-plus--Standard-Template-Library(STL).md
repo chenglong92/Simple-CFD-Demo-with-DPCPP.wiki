@@ -22,7 +22,7 @@ public:
     T m_data;  
 };  
 ```
-```
+```CPP
 //template.cpp  
 #include "template.hpp"  
 template<typename T>  
@@ -33,8 +33,7 @@ Dylan<T>::Dylan(T t)
 
 template class Dylan<int>;  
 ```
-
-```
+```CPP
 //main.cpp  
 #include "template.hpp"  
 extern template class Dylan<int>;  
