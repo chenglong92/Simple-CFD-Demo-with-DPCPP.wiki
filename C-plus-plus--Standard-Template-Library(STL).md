@@ -24,7 +24,8 @@ void Swap( T &a, T &b )
 int main()
 {
     int a = 10, b = 20;
-    Swap( a, b ); 
+    Swap( a, b ); // int + template function = function definition (instantiation)
+    return 0;
 }
 ```
 
