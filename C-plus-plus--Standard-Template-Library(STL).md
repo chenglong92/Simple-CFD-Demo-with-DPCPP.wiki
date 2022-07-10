@@ -1,16 +1,34 @@
-## **Vector**
+## **1. Vector**
 Vector is a sequential containers. If the vector is used as function args, there are three manners to pass args: 
 
-#### (1) pass by value
+#### (a) pass by value, copy
 `function1(vector<int> vec)`
 
-#### (2) pass by address reference
+#### (b) pass by address reference, no copy
 `function2(vector<int> &vec)`
 
-#### (3) pass by pointers
+#### (c) pass by pointers, no copy
 `function3(vector<int> *vec)`
 
-## **Explicit Instantiation**
+## **2. Implicit Instantiation**
+```CPP
+template<typename T>
+void Swap( T &a, T &b )
+{
+    T temp;
+    temp = a;
+    a = b;
+    b = temp;
+}
+
+int main()
+{
+    int a = 10, b = 20;
+    Swap( a, b ); 
+}
+```
+
+## **3. Explicit Instantiation**
 [Explicit Instantiation](https://blog.csdn.net/Jxianxu/article/details/124359007)  
 ```CPP
 // template.hpp  
