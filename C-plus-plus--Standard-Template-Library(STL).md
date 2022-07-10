@@ -51,7 +51,7 @@ Dylan<T>::Dylan(T t)
     m_data = t;  
 }  
 
-template class Dylan<int>;  
+template class Dylan<int>;  // explicit instantiation. 
 ```
 ```CPP
 //main.cpp  
