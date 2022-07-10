@@ -1,4 +1,4 @@
-## Vector
+## **Vector**
 Vector is a sequential containers. If the vector is used as function args, there are three manners to pass args: 
 
 #### (1) pass by value
@@ -10,38 +10,38 @@ Vector is a sequential containers. If the vector is used as function args, there
 #### (3) pass by pointers
 `function3(vector<int> *vec)`
 
-## Explicit Instantiation
+## **Explicit Instantiation**
 [Explicit Instantiation](https://blog.csdn.net/Jxianxu/article/details/124359007)
 `
-// template.hpp
-template<typename T>
-class Dylan
-{
-public:
-    Dylan(T t);
-    T m_data;
-};
+// template.hpp  
+template<typename T>  
+class Dylan  
+{  
+public:  
+    Dylan(T t);  
+    T m_data;  
+};  
 `
 `
-//template.cpp
-#include "template.hpp"
-template<typename T>
-Dylan<T>::Dylan(T t)
-{
-    m_data = t;
-}
+//template.cpp  
+#include "template.hpp"  
+template<typename T>  
+Dylan<T>::Dylan(T t)  
+{  
+    m_data = t;  
+}  
 
-template class Dylan<int>;
+template class Dylan<int>;  
 `
 
 `
-//main.cpp
-#include "template.hpp"
-extern template class Dylan<int>;
+//main.cpp  
+#include "template.hpp"  
+extern template class Dylan<int>;  
 
-int main()
-{
-    Dylan<int> dylan(3);
-    Dylan<float> dylan1(3.0);  // went wrong, no explicit instantiation.
-}
+int main()  
+{  
+    Dylan<int> dylan(3);  
+    Dylan<float> dylan1(3.0);  // went wrong, no explicit instantiation.  
+}  
 `
