@@ -1,1 +1,1 @@
-file:///home/chenglong/Pictures/Screenshot%20from%202022-07-17%2013-28-45.png
+![a](file:///home/chenglong/Pictures/Screenshot%20from%202022-07-17%2013-28-45.png)
